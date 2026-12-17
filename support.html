@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>帮助与支持 · Palma</title>
+  <meta name="description" content="Palma 使用帮助、问题排查和运行日志说明。">
+  <meta name="theme-color" content="#050608">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav solid" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><img src="assets/palma-icon.png" alt="" width="30" height="30"><span>Palma</span></a>
+    <nav class="links" aria-label="网站导航">
+      <a href="index.html#fit">功能</a>
+      <a href="index.html#privacy">隐私</a>
+      <a href="index.html#platforms">平台</a>
+      <a href="index.html#faq">常见问题</a>
+    </nav>
+    <a class="btn btn-small" href="index.html#get">下载 Palma</a>
+  </div>
+</header>
+<main class="doc">
+  <div class="wrap narrow">
+    <h1>帮助与支持</h1>
+    <p class="updated">Palma 0.1.0</p>
+
+    <h2>开始使用</h2>
+    <ol>
+      <li>在 Mac 上打开安装包，装好后 Palma 会自动打开，并设为登录时自动启动。</li>
+      <li>按 Palma 窗口里的提示，在 系统设置 › 隐私与安全性 里打开 <b>屏幕录制</b>、<b>辅助功能</b> 和 <b>输入监控</b>。</li>
+      <li>在 iPhone 上打开 Palma，选中你的 Mac；核对两边的配对码一致后，在 Mac 上点“允许”。</li>
+      <li>想在外面连回家：Mac 和 iPhone 都安装 Tailscale 并登录同一个账号。</li>
+    </ol>
+
+    <h2>常见问题排查</h2>
+    <h3>iPhone 上找不到我的 Mac</h3>
+    <p>确认两台设备在同一个 Wi-Fi，且 iPhone 上允许了 Palma 的“本地网络”权限（设置 › 隐私与安全性 › 本地网络）。不在同一网络时，用 Tailscale 地址（100.x.x.x）手动添加。</p>
+    <h3>能看到画面，但点按和打字没反应</h3>
+    <p>Mac 上的“辅助功能”权限没有打开。打开后无需重启 Palma。</p>
+    <h3>连上了但是黑屏，或提示屏幕捕获失败</h3>
+    <p>检查 Mac 上的“屏幕录制”权限；macOS 有时会再弹一次确认窗口，需要在 Mac 上点“允许”。另外，Mac 处于锁屏界面时无法捕获画面。</p>
+    <h3>Mac 睡着了连不上</h3>
+    <p>睡眠中的 Mac 会断网。Palma 默认在接电源时阻止睡眠，可以在 Palma 窗口里改为“始终”。MacBook 合盖会睡眠，除非接着电源和外接显示器。</p>
+    <h3>画面有点糊</h3>
+    <p>网络变慢时 Palma 会自动降低清晰度以保证流畅，网络恢复后会自动升回去。也可以在 Mac 上关掉“按网速自动调节画质”。</p>
+
+    <h2>运行日志</h2>
+    <p>遇到问题时，日志能帮我们快速定位原因。日志只包含连接和错误信息，不含你输入的文字或屏幕内容。</p>
+    <ul>
+      <li><b>Mac：</b>Palma 窗口 › 诊断 › 打开运行日志（文件在 <code>~/Library/Logs/Palma/host.log</code>）。</li>
+      <li><b>iPhone：</b>首页左上角设置 › 诊断 › 分享运行日志。</li>
+    </ul>
+
+    <h2>联系我们</h2>
+    <div class="callout">联系邮箱即将公布。</div>
+
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-card">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="index.html"><img src="assets/palma-icon.png" alt="" width="40" height="40"><span>Palma</span></a>
+          <p class="tag">把电脑放在掌心。</p>
+          <p class="made">版本 0.1.0</p>
+        </div>
+        <div>
+          <h4>下载</h4>
+          <ul>
+            <li><a href="index.html#get">Mac 版</a></li>
+            <li><a href="index.html#get">Windows 预览版</a></li>
+            <li><a href="index.html#get">安卓版</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>支持</h4>
+          <ul>
+            <li><a href="support.html">帮助与支持</a></li>
+            <li><a href="privacy.html">隐私政策</a></li>
+            <li><a href="index.html#faq">常见问题</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <p>Apple、Mac、macOS、iPhone、App Store 是 Apple Inc. 的商标；Windows 是 Microsoft Corporation 的商标；Android 是 Google LLC 的商标；Tailscale 是 Tailscale Inc. 的商标。Palma 与上述公司没有关联。</p>
+        <div class="legal-row"><span>© 2026 Palma</span><a href="#">回到顶部 ↑</a></div>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

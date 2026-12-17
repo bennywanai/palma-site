@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Palma · 把电脑放在掌心</title>
+  <meta name="description" content="Palma 让 iPhone 和安卓手机看见并操控你的 Mac 和 Windows 电脑：为手机重新排版的屏幕、60 帧、剪贴板互通、隐私黑屏，端到端加密，无需账号。">
+  <meta property="og:title" content="Palma · 把电脑放在掌心">
+  <meta property="og:description" content="用手机看见并操控你的电脑。无需账号，不经过服务器。">
+  <meta property="og:image" content="assets/palma-icon.png">
+  <meta name="theme-color" content="#050608">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top"><img src="assets/palma-icon.png" alt="" width="30" height="30"><span>Palma</span></a>
+    <nav class="links" aria-label="页面导航">
+      <a href="#fit">排版</a>
+      <a href="#touch">操控</a>
+      <a href="#privacy">隐私</a>
+      <a href="#platforms">平台</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="btn btn-small" href="#get">下载 Palma</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-sea" aria-hidden="true"></div>
+
+    <div class="hero-device" aria-hidden="true">
+      <div class="phone">
+        <div class="island"></div>
+        <div class="screen">
+          <div class="layer desk-fit on">
+            <div class="mbar"><i></i><i></i><i></i><i></i><b></b></div>
+            <div class="win w1"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70 hi"></div><div class="ln w90"></div><div class="thumbs"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="ln w50"></div><div class="ln w90"></div></div></div>
+            <div class="win w2"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w90"></div><div class="ln w70"></div><div class="ln w30"></div></div></div>
+            <div class="dock"><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <h1>把电脑，<br>放在掌心。</h1>
+      <p class="lead">Palma 让 iPhone 和安卓手机看见并操控你的 Mac 和 Windows 电脑。屏幕按手机重新排版，点按、拖拽、打字、复制粘贴都顺手。</p>
+      <div class="cta">
+        <a class="btn" href="#get">
+          <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+          免费下载
+        </a>
+        <a class="btn btn-ghost" href="#fit">看看它怎么用</a>
+      </div>
+      <p class="platform-line">电脑：<b>Mac</b> · <b>Windows</b>（预览版）　手机：<b>iPhone</b> · <b>Android</b></p>
+      <svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </section>
+
+  <!-- ============ Highlights ============ -->
+  <section class="hl" aria-labelledby="hl-title">
+    <div class="wrap hl-head">
+      <h2 class="title" id="hl-title">先看重点。</h2>
+      <div class="hl-arrows">
+        <button class="round" type="button" data-scroll="-1" aria-label="上一张"><svg class="i" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="round" type="button" data-scroll="1" aria-label="下一张"><svg class="i" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="hl-track" id="hl-track">
+      <article class="hl-card">
+        <a class="cover" href="#fit" aria-label="为手机排版"></a>
+        <h3>为手机重新排版</h3>
+        <p>电脑多出一块手机形状的屏幕，铺满不留黑边。</p>
+        <div class="art art-fit" aria-hidden="true">
+          <div class="phone"><div class="island"></div><div class="screen"><div class="layer desk-fit on">
+            <div class="mbar"><i></i><i></i><i></i><b></b></div>
+            <div class="win w1"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70 hi"></div><div class="ln w90"></div><div class="thumbs"><i></i><i></i><i></i></div></div></div>
+            <div class="win w2"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w90"></div></div></div>
+          </div></div></div>
+        </div>
+      </article>
+      <article class="hl-card">
+        <a class="cover" href="#touch" aria-label="60 帧"></a>
+        <h3>60 帧，跟手</h3>
+        <p>拖窗口、滚网页，画面紧跟手指。</p>
+        <div class="art art-fps" aria-hidden="true"><div class="big-num">60<small>fps</small></div></div>
+      </article>
+      <article class="hl-card">
+        <a class="cover" href="#clipboard" aria-label="剪贴板互通"></a>
+        <h3>剪贴板互通</h3>
+        <p>电脑上复制，手机上粘贴，反过来也行。</p>
+        <div class="art art-icon" aria-hidden="true"><div class="orb"><svg class="i" viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="17" rx="2.5"/><path d="M9 4.5V3.8A.8.8 0 0 1 9.8 3h4.4a.8.8 0 0 1 .8.8v.7M9 10h6M9 13.5h6M9 17h3.5"/></svg></div></div>
+      </article>
+      <article class="hl-card">
+        <a class="cover" href="#privacy" aria-label="隐私黑屏"></a>
+        <h3>隐私黑屏</h3>
+        <p>远程使用时电脑屏幕全黑，有人碰就锁定。</p>
+        <div class="art art-icon" aria-hidden="true"><div class="orb night"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div></div>
+      </article>
+      <article class="hl-card">
+        <a class="cover" href="#connect" aria-label="随处连接"></a>
+        <h3>在家或在外</h3>
+        <p>同一个 Wi-Fi 自动发现，出门走 Tailscale。</p>
+        <div class="art art-icon" aria-hidden="true"><div class="orb sea"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></div></div>
+      </article>
+      <article class="hl-card">
+        <a class="cover" href="#platforms" aria-label="四个平台"></a>
+        <h3>四个平台，一个 Palma</h3>
+        <p>Mac、Windows 当电脑，iPhone、安卓来控制。</p>
+        <div class="art art-platforms" aria-hidden="true"><div class="os-grid"><span>Mac</span><span>Windows</span><span>iPhone</span><span>Android</span></div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ Fit to the phone ============ -->
+  <section class="section" id="fit">
+    <div class="wrap">
+      <p class="eyebrow">为手机排版</p>
+      <h2 class="title">不是缩小，<span>是重新排版。</span></h2>
+      <p class="intro">把整个大屏幕缩进手机，字小得看不清。Palma 让 Mac 多出一块<b>和你手机一样形状</b>的屏幕，macOS 直接按它排版：菜单栏、窗口、程序坞都刚好放下。</p>
+
+      <div class="stage fit-demo" id="fit-demo" data-mode="phone">
+        <div class="scene" aria-hidden="true">
+          <div class="phone">
+            <div class="island"></div>
+            <div class="screen">
+              <div class="layer desk-fit on" data-show="phone">
+                <div class="mbar"><i></i><i></i><i></i><i></i><b></b></div>
+                <div class="win w1"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70 hi"></div><div class="ln w90"></div><div class="thumbs"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="ln w50"></div><div class="ln w90"></div><div class="ln w70"></div></div></div>
+                <div class="win w2"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w90"></div><div class="ln w70"></div><div class="ln w30"></div></div></div>
+                <div class="dock"><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="layer desk-wide" data-show="landscape">
+                <div class="mbar"><i></i><i></i><i></i><i></i><b></b></div>
+                <div class="win w1"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70 hi"></div><div class="ln w90"></div><div class="thumbs"><i></i><i></i><i></i></div></div></div>
+                <div class="win w2"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w90"></div><div class="ln w70"></div><div class="ln w50"></div><div class="ln w90"></div></div></div>
+                <div class="dock"><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="layer desk-mirror" data-show="mirror">
+                <div class="letterbox-note top">黑边</div>
+                <div class="mini-mac">
+                  <div class="mbar"><i></i><i></i><i></i><b></b></div>
+                  <div class="win w1"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70 hi"></div><div class="ln w90"></div><div class="ln w50"></div></div></div>
+                  <div class="win w2"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w90"></div><div class="ln w50"></div></div></div>
+                  <div class="dock"><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="letterbox-note">黑边</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="seg" role="group" aria-label="画面方式" data-seg="fit-demo">
+          <button type="button" data-v="phone" aria-pressed="true" data-cap="Mac 多出一块和手机同样形状的屏幕，窗口、菜单栏、程序坞都按手机排好，没有黑边。">手机形状</button>
+          <button type="button" data-v="landscape" aria-pressed="false" data-cap="把手机横过来，这块屏幕也跟着变成横的，两个窗口可以并排放。">横过来</button>
+          <button type="button" data-v="mirror" aria-pressed="false" data-cap="也可以原样显示 Mac 自己的屏幕：完整显示会留黑边，填满屏幕则让画面跟着鼠标走。">原样显示</button>
+        </div>
+        <p class="caption" aria-live="polite">Mac 多出一块和手机同样形状的屏幕，窗口、菜单栏、程序坞都按手机排好，没有黑边。</p>
+      </div>
+
+      <div class="points">
+        <div><h3>只用这块，或者并排</h3><p>手机屏幕可以当第二块屏幕，Mac 自己的屏幕照用；也可以让所有窗口都只排在手机上。</p></div>
+        <div><h3>断开就还原</h3><p>断开连接后这块屏幕自动消失，挪过去的窗口回到原来的位置和大小。</p></div>
+        <div><h3>贴着灵动岛</h3><p>竖着拿有灵动岛的 iPhone 时，按钮排在灵动岛两边，画面从顶部就开始。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Touch & keyboard ============ -->
+  <section class="section" id="touch">
+    <div class="wrap">
+      <p class="eyebrow">触控与键盘</p>
+      <h2 class="title">手指就是鼠标，<span>键盘随叫随到。</span></h2>
+      <p class="intro">画面默认 <b>60 帧</b>，用硬件编码，拖窗口、滚网页都跟得上手指。网络变慢时先降到 30 帧保住清晰和流畅，网速回来再自动升回 60 帧。</p>
+
+      <div class="stage gesture-demo" id="gesture-demo" data-mode="tap">
+        <div class="scene" aria-hidden="true">
+          <div class="phone">
+            <div class="island"></div>
+            <div class="screen">
+              <div class="layer g-tap on" data-show="tap">
+                <div class="mbar" style="top:40px"><i></i><i></i><i></i><i></i><b></b></div>
+                <div class="win" style="left:8px;right:8px;top:66px;bottom:60px"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70 hi"></div><div class="ln w90"></div><div class="ln w50"></div><div class="thumbs"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+                <div class="menu"><div class="ln w90"></div><div class="ln w70"></div><div class="ln w90"></div><div class="ln w50"></div></div>
+                <div class="ripple"></div><div class="touch t1"></div>
+              </div>
+              <div class="layer g-drag" data-show="drag">
+                <div class="mbar" style="top:40px"><i></i><i></i><i></i><i></i><b></b></div>
+                <div class="win" style="left:8px;right:8px;top:66px;height:30%;opacity:.55"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w90"></div><div class="ln w50"></div></div></div>
+                <div class="win w1" style="left:14%;top:21%;width:62%;height:30%"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70 hi"></div><div class="ln w90"></div><div class="ln w50"></div></div></div>
+                <div class="touch t1"></div>
+              </div>
+              <div class="layer g-scroll" data-show="scroll">
+                <div class="mbar" style="top:40px;z-index:2"><i></i><i></i><i></i><i></i><b></b></div>
+                <div class="content">
+                  <div class="para"><div class="ln w70 hi"></div><div class="ln w90"></div><div class="ln w90"></div><div class="ln w50"></div></div>
+                  <div class="para"><div class="thumbs"><i></i><i></i><i></i></div></div>
+                  <div class="para"><div class="ln w90"></div><div class="ln w70"></div><div class="ln w90"></div><div class="ln w30"></div></div>
+                  <div class="para"><div class="ln w90"></div><div class="ln w90"></div><div class="ln w50"></div></div>
+                  <div class="para"><div class="thumbs"><i></i><i></i><i></i></div></div>
+                  <div class="para"><div class="ln w70"></div><div class="ln w90"></div><div class="ln w50"></div></div>
+                </div>
+                <div class="touch t1"></div><div class="touch t2"></div>
+              </div>
+              <div class="layer g-pinch" data-show="pinch">
+                <div class="zoom">
+                  <div class="mbar" style="top:40px"><i></i><i></i><i></i><i></i><b></b></div>
+                  <div class="win" style="left:8px;right:8px;top:66px;bottom:60px"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70 hi"></div><div class="ln w90"></div><div class="ln w50"></div><div class="thumbs"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="ln w90"></div></div></div>
+                </div>
+                <div class="touch t1"></div><div class="touch t2"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="seg" role="group" aria-label="手势" data-seg="gesture-demo">
+          <button type="button" data-v="tap" aria-pressed="true" data-cap="单指点按是左键单击，快速点两下是双击；双指点按是右键，弹出菜单。">点按</button>
+          <button type="button" data-v="drag" aria-pressed="false" data-cap="长按后拖动，就是按住左键拖：拖窗口、选文字都行。">拖动窗口</button>
+          <button type="button" data-v="scroll" aria-pressed="false" data-cap="双指拖动是滚动；三指左右滑切换桌面，三指上滑打开调度中心。">双指滚动</button>
+          <button type="button" data-v="pinch" aria-pressed="false" data-cap="双指捏合放大到 6 倍看清小字，放大后画面会跟着鼠标走。">捏合放大</button>
+        </div>
+        <p class="caption" aria-live="polite">单指点按是左键单击，快速点两下是双击；双指点按是右键，弹出菜单。</p>
+      </div>
+
+      <div class="points">
+        <div><h3>键盘一点就开</h3><p>右下角的悬浮按钮弹出键盘，中文输入、语音听写都能直接打到电脑上；esc、tab、方向键和 ⌘⌥⌃⇧ 都在工具条上。</p></div>
+        <div><h3>你的应用，一排就到</h3><p>底部列出电脑上正在运行的应用，点一下切过去；调度中心、切换桌面、显示桌面也是一键。</p></div>
+        <div><h3>两种指法</h3><p>触控板模式适合小屏，手指相对移动光标；直接点按模式点哪儿就点哪儿。还能用 🔒 固定画面，防止误缩放。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Clipboard ============ -->
+  <section class="section" id="clipboard">
+    <div class="wrap">
+      <p class="eyebrow">剪贴板互通</p>
+      <h2 class="title">这边复制，<span>那边粘贴。</span></h2>
+      <p class="intro">在电脑上拷贝文字或图片，手机的剪贴板马上就是同样的内容；手机上拷贝的，点一下粘贴按钮就贴进电脑当前的应用里。</p>
+
+      <div class="stage clip-demo" id="clip-demo" data-mode="to-phone">
+        <div class="scene" aria-hidden="true">
+          <div class="clip-row">
+            <div class="laptop">
+              <div class="lid"><div class="lcd">
+                <div class="mini-mac">
+                  <div class="mbar"><i></i><i></i><i></i><b></b></div>
+                  <div class="win" style="left:10%;top:16%;width:62%;height:64%"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70"></div><div class="ln w90 sel"></div><div class="ln w50"></div><div class="ln w90"></div></div></div>
+                </div>
+              </div></div>
+              <div class="base"></div>
+            </div>
+            <div class="phone">
+              <div class="island"></div>
+              <div class="screen">
+                <div class="layer on desk-fit">
+                  <div class="mbar" style="top:26px;height:12px"><i></i><i></i><i></i><b></b></div>
+                  <div class="win" style="left:6px;right:6px;top:44px;height:46%"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70"></div><div class="ln w90"></div><div class="ln w50"></div></div></div>
+                </div>
+                <div class="paste-btn"><svg class="i" viewBox="0 0 24 24"><rect x="6" y="4" width="12" height="17" rx="2.5"/><path d="M9 4.5V3.8A.8.8 0 0 1 9.8 3h4.4a.8.8 0 0 1 .8.8v.7"/></svg>粘贴</div>
+              </div>
+            </div>
+          </div>
+          <div class="clip-chip"><span class="swatch"></span><span class="t">“周五 3 点开会”</span><span class="img-t">图片</span></div>
+        </div>
+        <div class="seg" role="group" aria-label="方向" data-seg="clip-demo">
+          <button type="button" data-v="to-phone" aria-pressed="true" data-cap="电脑 → 手机：自动同步。手机上会短暂提示“已拷贝电脑上的文字”，在任何应用里都能直接粘贴。">电脑 → 手机</button>
+          <button type="button" data-v="to-mac" aria-pressed="false" data-cap="手机 → 电脑：点键盘上方的粘贴按钮，文字或图片放进电脑的剪贴板，并自动粘贴到当前应用。">手机 → 电脑</button>
+        </div>
+        <p class="caption" aria-live="polite">电脑 → 手机：自动同步。手机上会短暂提示“已拷贝电脑上的文字”，在任何应用里都能直接粘贴。</p>
+      </div>
+
+      <div class="points">
+        <div><h3>文字和图片</h3><p>文字最多 1 MB，图片最多 8 MB，PNG 原样传过去，不会被二次压缩。</p></div>
+        <div><h3>密码不碰</h3><p>密码管理器里拷贝的密码会被标成“隐藏”，Palma 不读取、不同步。</p></div>
+        <div><h3>想关就关</h3><p>电脑端设置里一个开关就能停用；运行日志只记“文字 12 个字”这样的种类和大小，从不记内容。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Connect ============ -->
+  <section class="section" id="connect">
+    <div class="wrap">
+      <p class="eyebrow">随处连接</p>
+      <h2 class="title">隔壁房间，<span>或者另一个城市。</span></h2>
+      <p class="intro">在家走局域网，出门走 Tailscale。Palma 会同时试几条路，哪条先通用哪条；你不用记 IP，也不用改路由器。</p>
+
+      <div class="tiles">
+        <div class="tile">
+          <div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.6 15.8a5 5 0 0 1 6.8 0"/><circle cx="12" cy="19" r="1.2"/></svg></div>
+          <h3>同一个 Wi-Fi</h3>
+          <p>打开就能看到家里的电脑，自动发现，点一下就连。</p>
+        </div>
+        <div class="tile">
+          <div class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></div>
+          <h3>Tailscale，在外也能连</h3>
+          <p>电脑和手机登录同一个 Tailscale 账号，在外面也能直接连回去，画面不经过任何 Palma 服务器。</p>
+          <div class="route"><span>手机</span><i></i><span>Tailscale</span><i></i><span>电脑</span></div>
+        </div>
+        <div class="tile">
+          <div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 4v5h-5"/></svg></div>
+          <h3>断了自己连回来</h3>
+          <p>进电梯、换网络都不用管，信号回来几秒内自动重连。</p>
+        </div>
+        <div class="tile">
+          <div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v6M7.5 5.5a7.5 7.5 0 1 0 9 0"/></svg></div>
+          <h3>开机自启，崩溃自愈</h3>
+          <p>Mac 端登录时自动启动，万一崩溃几秒内自己恢复；接着电源时不让电脑睡着。</p>
+        </div>
+        <div class="tile wide">
+          <div class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="2.5" y="5" width="12" height="8.5" rx="1.5"/><path d="M6 17h5"/><rect x="16" y="8" width="5.5" height="11" rx="1.5"/></svg></div>
+          <h3>多台手机，多台电脑</h3>
+          <p>一部手机可以保存好几台电脑，一台电脑也可以配对好几部手机，每部都要在电脑上单独允许一次，随时可以移除。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Privacy ============ -->
+  <section class="section" id="privacy">
+    <div class="wrap">
+      <p class="eyebrow">隐私与安全</p>
+      <h2 class="title">你的屏幕，<span>只属于你。</span></h2>
+      <p class="intro">画面、键盘和剪贴板只在你自己的设备之间传，全程加密。<b>没有 Palma 账号，没有 Palma 服务器</b>，也没人能替你按下“允许”。</p>
+
+      <div class="stage privacy-demo" id="privacy-demo" data-mode="remote">
+        <div class="scene" aria-hidden="true">
+          <div class="laptop">
+            <div class="lid"><div class="lcd">
+              <div class="layer priv-black on" data-show="remote"><div class="msg"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>正在用手机控制</div></div>
+              <div class="layer priv-lock" data-show="touched"><div class="avatar"></div><div class="pw"></div><small>输入密码以解锁</small></div>
+            </div></div>
+            <div class="base"></div>
+          </div>
+          <div class="priv-phone">
+            <div class="phone">
+              <div class="island"></div>
+              <div class="screen">
+                <div class="layer desk-fit on" data-show="remote">
+                  <div class="mbar" style="top:24px;height:11px"><i></i><i></i><b></b></div>
+                  <div class="win" style="left:5px;right:5px;top:40px;height:44%"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="ln w70 hi"></div><div class="ln w90"></div></div></div>
+                  <div class="win" style="left:5px;right:5px;top:calc(40px + 44% + 6px);height:22%"><div class="bar"><i></i><i></i><i></i></div></div>
+                </div>
+                <div class="layer gone" data-show="touched">已断开<br>电脑已锁定</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="seg" role="group" aria-label="情形" data-seg="privacy-demo">
+          <button type="button" data-v="remote" aria-pressed="true" data-cap="你在手机上用的时候，电脑自己的屏幕全黑，只有一行暗色提示；手机上照常看到完整画面。">远程使用中</button>
+          <button type="button" data-v="touched" aria-pressed="false" data-cap="有人碰了电脑的键盘或鼠标，电脑立即锁定，手机断开并收到提示。黑屏解除时，电脑一定已经锁好。">有人碰了电脑</button>
+        </div>
+        <p class="caption" aria-live="polite">你在手机上用的时候，电脑自己的屏幕全黑，只有一行暗色提示；手机上照常看到完整画面。</p>
+      </div>
+
+      <details class="acc">
+        <summary>技术细节</summary>
+        <div class="acc-body">
+          <ul>
+            <li><b>配对：</b>第一次连接时两边显示同一个 6 位配对码，你核对一致后在电脑上点“允许”。之后靠设备密钥认出彼此，没配对过的设备一律拒绝。</li>
+            <li><b>加密：</b>每次连接用 X25519 交换密钥，画面和操作用 ChaCha20-Poly1305 加密；被篡改或重放的数据直接丢弃。</li>
+            <li><b>只在你的网络上：</b>电脑只接受局域网和 Tailscale 里的连接，公网地址一律拒绝。</li>
+            <li><b>意外也先锁：</b>手机断开、网络断开 30 秒、Palma 退出甚至崩溃，只要黑屏开着，电脑都会先锁定。</li>
+            <li><b>日志不碰内容：</b>运行日志只记录连接、错误和画质变化，从不记录你打的字、按的键、剪贴板或屏幕内容。</li>
+          </ul>
+        </div>
+      </details>
+      <p class="center-link"><a class="text-link" href="privacy.html">阅读隐私政策</a></p>
+    </div>
+  </section>
+
+  <!-- ============ Platforms ============ -->
+  <section class="section" id="platforms">
+    <div class="wrap">
+      <p class="eyebrow">平台</p>
+      <h2 class="title">两种电脑，<span>两种手机。</span></h2>
+      <p class="intro">所有版本说同一种加密协议，所以任意组合都能互连：iPhone 控制 Windows，安卓控制 Mac，都可以。</p>
+
+      <div class="tiles">
+        <div class="tile">
+          <div class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M1.5 19.5h21"/></svg></div>
+          <h3>Mac</h3>
+          <p>被控制的电脑。macOS 14 及以上，Apple 芯片和 Intel 都支持。</p>
+          <div class="chips"><span class="chip ok">正式版</span><span class="chip">.pkg 安装包</span></div>
+        </div>
+        <div class="tile">
+          <div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 12.5h7.5v7L3 18.5zM12 12.5h9V21l-9-1.3z"/></svg></div>
+          <h3>Windows</h3>
+          <p>被控制的电脑。Windows 10（1809 及以上）或 Windows 11，64 位。</p>
+          <div class="chips"><span class="chip beta">预览版</span><span class="chip">.zip 免安装</span></div>
+        </div>
+        <div class="tile">
+          <div class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 5h3"/></svg></div>
+          <h3>iPhone</h3>
+          <p>用来控制的手机。iOS 17 及以上，有灵动岛的机型按钮贴着灵动岛排。</p>
+          <div class="chips"><span class="chip">即将上架 App Store</span></div>
+        </div>
+        <div class="tile">
+          <div class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg></div>
+          <h3>Android</h3>
+          <p>用来控制的手机。Android 8.0 及以上，64 位（arm64）手机。</p>
+          <div class="chips"><span class="chip beta">预览版</span><span class="chip">.apk 直接安装</span></div>
+        </div>
+        <div class="tile wide">
+          <div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
+          <h3>动动嘴，让 AI 帮你点（iPhone + Mac）</h3>
+          <p>按住麦克风说“打开备忘录，新建一条周末计划”，AI 看着屏幕一步步替你操作；说“停”立刻停下，删除这类操作会先问你。需要在 Mac 上登录 Antigravity CLI。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Get Palma ============ -->
+  <section class="section" id="get">
+    <div class="wrap">
+      <p class="eyebrow">开始使用</p>
+      <h2 class="title">三步装好，<span>以后随手就连。</span></h2>
+
+      <div class="setup">
+        <div class="step">
+          <span class="n">1</span>
+          <h3>在电脑上安装 Palma</h3>
+          <p>Mac：打开安装包（如果 macOS 提示无法验证，到 系统设置 › 隐私与安全性 点“仍要打开”），按提示允许屏幕录制、辅助功能和输入监控，之后登录时自动启动。Windows：解压后双击 <b>palma-host.exe</b>，用的时候保持它的窗口开着。</p>
+          <div class="dl">
+            <div class="dl-item">
+              <a class="btn" href="https://github.com/bennywanai/palma-site/releases/download/v0.1.0/Palma-0.1.0-mac.pkg">
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>下载 Mac 版
+              </a>
+              <small>0.1.0 · macOS 14+</small>
+            </div>
+            <div class="dl-item">
+              <a class="btn btn-ghost" href="https://github.com/bennywanai/palma-site/releases/download/v0.1.0/Palma-0.1.0-windows-x64.zip">
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>下载 Windows 预览版
+              </a>
+              <small>Windows 10 / 11 · 64 位</small>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <span class="n">2</span>
+          <h3>在手机上安装 Palma</h3>
+          <p>iPhone 版即将上架 App Store。安卓手机下载 APK 后打开，按提示允许“安装未知应用”。</p>
+          <div class="dl">
+            <div class="dl-item">
+              <span class="btn" aria-disabled="true">iPhone 版 · 即将上架</span>
+            </div>
+            <div class="dl-item">
+              <a class="btn btn-ghost" href="https://github.com/bennywanai/palma-site/releases/download/v0.1.0/Palma-0.1.0-android.apk">
+                <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>下载安卓版 APK
+              </a>
+              <small>Android 8.0+ · 64 位</small>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <span class="n">3</span>
+          <h3>配对一次，以后点一下就连</h3>
+          <p>在手机上选中你的电脑，核对两边显示的 6 位配对码一致，在电脑上点“允许”。在外面用的话，电脑和手机都装好 Tailscale 并登录同一个账号。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section faq" id="faq">
+    <div class="wrap narrow">
+      <p class="eyebrow">常见问题</p>
+      <h2 class="title">你可能想知道。</h2>
+      <div style="margin-top:34px">
+        <details class="acc">
+          <summary>要注册账号吗？要付费吗？</summary>
+          <div class="acc-body">不用注册，也没有 Palma 账号和服务器。当前版本免费。</div>
+        </details>
+        <details class="acc">
+          <summary>不在家的时候怎么连？</summary>
+          <div class="acc-body">在电脑和手机上都装好 Tailscale 并登录同一个账号，Palma 就能通过它直接连回你的电脑，不需要在路由器上做任何设置。</div>
+        </details>
+        <details class="acc">
+          <summary>电脑息屏、睡眠或关机了，还能连吗？</summary>
+          <div class="acc-body">息屏没问题，一连上就会点亮显示器。Mac 版默认在接着电源时阻止睡眠；如果电脑已经睡着或关机，就没法从网络唤醒了（MacBook 合上盖子也会睡眠，除非接着电源和外接显示器）。</div>
+        </details>
+        <details class="acc">
+          <summary>为什么 Mac 上要给屏幕录制、辅助功能和输入监控权限？</summary>
+          <div class="acc-body">屏幕录制用来把画面传到手机；辅助功能用来执行你在手机上的点按和打字；输入监控只用来发现“有人在碰这台 Mac”，好在隐私黑屏时立刻锁定。</div>
+        </details>
+        <details class="acc">
+          <summary>Windows 版和安卓版现在能用吗？</summary>
+          <div class="acc-body">都是预览版：看画面、操控、剪贴板和配对都已经做好，还在更多电脑和手机上测试，可能会遇到问题。Windows 版暂时没有数字签名，第一次运行时 SmartScreen 可能提示“已保护你的电脑”，点“更多信息 › 仍要运行”即可。</div>
+        </details>
+        <details class="acc">
+          <summary>我在外面用的时候，家里的人能看到我的屏幕吗？</summary>
+          <div class="acc-body">不能。Mac 上的“隐私黑屏”默认打开，远程使用期间屏幕全黑；有人动键盘或鼠标，电脑立即锁定，需要密码才能进入。</div>
+        </details>
+        <details class="acc">
+          <summary>能传声音或文件吗？</summary>
+          <div class="acc-body">当前版本不传声音和文件，专注在画面、操控和剪贴板上。剪贴板可以传文字和图片。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-card">
+    <div class="wrap">
+      <div class="footer-top">
+        <div>
+          <a class="brand" href="#top"><img src="assets/palma-icon.png" alt="" width="40" height="40"><span>Palma</span></a>
+          <p class="tag">把电脑放在掌心。</p>
+          <p class="made">版本 0.1.0</p>
+        </div>
+        <div>
+          <h4>下载</h4>
+          <ul>
+            <li><a href="#get">Mac 版</a></li>
+            <li><a href="#get">Windows 预览版</a></li>
+            <li><a href="#get">安卓版</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>支持</h4>
+          <ul>
+            <li><a href="support.html">帮助与支持</a></li>
+            <li><a href="privacy.html">隐私政策</a></li>
+            <li><a href="#faq">常见问题</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <p>Apple、Mac、macOS、iPhone、App Store 是 Apple Inc. 的商标；Windows 是 Microsoft Corporation 的商标；Android 是 Google LLC 的商标；Tailscale 是 Tailscale Inc. 的商标。Palma 与上述公司没有关联。</p>
+        <div class="legal-row"><span>© 2026 Palma</span><a href="#top">回到顶部 ↑</a></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
